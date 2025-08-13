@@ -1,0 +1,17 @@
+.{
+    .name = .learn_through_input,
+    .version = "0.0.1",
+    .fingerprint = 0xc90b2830353a7dff,
+    .dependencies = .{
+        .dvui = .{
+            //.url = "https://github.com/lcarsos/dvui/archive/f4c972717f38bd86b5df7dbca612069a7898f220.tar.gz",
+            //.hash = "dvui-0.2.0-AQFJmWun0gB-yZoJQEk6ml8PfU6ZeBYTYNZuFSmnBkNJ",
+            .path = "../dvui",
+        },
+        .libxev = .{
+            .url = "https://github.com/mitchellh/libxev/archive/5647630d7bff969414a0edc24c03c30aff34b101.tar.gz",
+            .hash = "libxev-0.0.0-86vtc4b1EgCl0Kvo2Ixmjfl5PgAaJmvCXRIn_n89nCaR",
+        },
+    },
+    .paths = .{"src", "LICENSE"},
+}
